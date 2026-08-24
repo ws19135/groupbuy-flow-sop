@@ -1,0 +1,6 @@
+.spreadsheet_id
+.form_id
+.clasp.json
+__pycache__/
+*.pyc
+.DS_Store
